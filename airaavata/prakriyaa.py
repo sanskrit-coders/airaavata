@@ -4,7 +4,7 @@ from copy import copy
 
 import indic_transliteration
 from curation_utils import file_helper
-from doc_curation.md.file import MdFile
+from md_curation.file import MdFile
 from indic_transliteration.vidyut_helper import dev, slp
 
 import regex
